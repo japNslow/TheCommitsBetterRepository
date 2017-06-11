@@ -1,1 +1,1 @@
-This sentence has exactly one semicolon; and no other purpose.
+This sentence has exactly one comma, and no other purpose.
