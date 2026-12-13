@@ -142,8 +142,10 @@ That is the entire architecture of this project. It is perfect. Do not improve i
 - [x] Change one comma 1 000 times
 - [x] Reach 100 000 commits
 - [x] Reach 1 000 000 commits
-- [ ] Reach 10 000 000 commits
-- [ ] Become the most committed repository on GitHub
+- [x] Reach 10 000 000 commits
+- [ ] Reach 100 000 000 commits
+- [x] Become the most committed repository on GitHub
+- [ ] Become the most committed repository in human history (again)
 - [ ] Still contain zero lines of code
 - [ ] Get featured in a "top repositories" list anyway
 - [ ] Receive a pull request that adds a file (reject it)
@@ -321,8 +323,10 @@ git commit --allow-empty -m "chore: существование"
 - [x] Поменять одну запятую 1 000 раз
 - [x] Дойти до 100 000 коммитов
 - [x] Дойти до 1 000 000 коммитов
-- [ ] Дойти до 10 000 000 коммитов
-- [ ] Стать самым закоммиченным репозиторием на GitHub
+- [x] Дойти до 10 000 000 коммитов
+- [ ] Дойти до 100 000 000 коммитов
+- [x] Стать самым закоммиченным репозиторием на GitHub
+- [ ] Стать самым закоммиченным репозиторием в истории человечества (снова)
 - [ ] По-прежнему содержать ноль строк кода
 - [ ] Попасть в список «топ репозиториев» и всё равно
 - [ ] Получить pull request, добавляющий файл (отклонить)
