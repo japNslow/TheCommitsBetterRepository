@@ -141,7 +141,8 @@ That is the entire architecture of this project. It is perfect. Do not improve i
 - [x] Fill every day of the year with 1 000 commits
 - [x] Change one comma 1 000 times
 - [x] Reach 100 000 commits
-- [ ] Reach 1 000 000 commits
+- [x] Reach 1 000 000 commits
+- [ ] Reach 10 000 000 commits
 - [ ] Become the most committed repository on GitHub
 - [ ] Still contain zero lines of code
 - [ ] Get featured in a "top repositories" list anyway
@@ -319,7 +320,8 @@ git commit --allow-empty -m "chore: существование"
 - [x] Заполнить каждый день года 1 000 коммитов
 - [x] Поменять одну запятую 1 000 раз
 - [x] Дойти до 100 000 коммитов
-- [ ] Дойти до 1 000 000 коммитов
+- [x] Дойти до 1 000 000 коммитов
+- [ ] Дойти до 10 000 000 коммитов
 - [ ] Стать самым закоммиченным репозиторием на GitHub
 - [ ] По-прежнему содержать ноль строк кода
 - [ ] Попасть в список «топ репозиториев» и всё равно
