@@ -1,6 +1,7 @@
 # TheCommitsBetterRepository
 
-[![Commits](https://img.shields.io/github/commit-activity/t/japNslow/TheCommitsBetterRepository?label=commits&style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/commits)
+[![Commits](https://img.shields.io/badge/commits-11%2C111%2C111-brightgreen?style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/commits)
+[![GitHub's own counter](https://img.shields.io/badge/GitHub%27s%20own%20counter-ERROR%3A%20TOO%20MANY-red?style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/commits)
 [![Files](https://img.shields.io/badge/files-2-blue?style=flat-square)](./README.md)
 [![Issues](https://img.shields.io/github/issues/japNslow/TheCommitsBetterRepository?label=issues&style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/issues)
 [![Pull requests](https://img.shields.io/github/issues-pr/japNslow/TheCommitsBetterRepository?label=pull%20requests&style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/pulls)
@@ -168,8 +169,11 @@ We appreciate your enthusiasm. The commit count does not.
 **Q: Does this repository do anything?**
 A: It commits.
 
-**Q: Isn't this pointless?**
+**Q: Is this pointless?**
 A: Pointless is a file. We have no files.
+
+**Q: Why does the commits badge say "Error" and GitHub's header only show "History"?**
+A: At 11 111 111 commits, GitHub's own counters time out before they finish counting. The number broke their UI, so they politely stopped showing it. We consider this the highest possible review score.
 
 **Q: Why is the README longer than the project?**
 A: Because documentation is also a file, and we allowed ourselves exactly one exception.
@@ -351,6 +355,9 @@ git commit --allow-empty -m "chore: существование"
 
 **В: Разве это не бессмысленно?**
 О: Бессмысленность — это файл. У нас нет файлов.
+
+**В: Почему бейдж коммитов пишет «Error», а в шапке GitHub вместо числа только «History»?**
+О: На 11 111 111 коммитах собственные счётчики GitHub не успевают досчитать и падают по таймауту. Число сломало их интерфейс, и они аккуратно перестали его показывать. Считаем это высшей оценкой ревью.
 
 **В: Почему README длиннее проекта?**
 О: Потому что документация — тоже файл, и мы разрешили себе ровно одно исключение.
