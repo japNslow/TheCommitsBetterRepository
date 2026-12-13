@@ -1,7 +1,7 @@
 # TheCommitsBetterRepository
 
 [![Commits](https://img.shields.io/github/commit-activity/t/japNslow/TheCommitsBetterRepository?label=commits&style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/commits)
-[![Files](https://img.shields.io/badge/files-1-blue?style=flat-square)](./README.md)
+[![Files](https://img.shields.io/badge/files-2-blue?style=flat-square)](./README.md)
 [![Issues](https://img.shields.io/github/issues/japNslow/TheCommitsBetterRepository?label=issues&style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/issues)
 [![Pull requests](https://img.shields.io/github/issues-pr/japNslow/TheCommitsBetterRepository?label=pull%20requests&style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/pulls)
 [![Lines of code](https://img.shields.io/badge/lines%20of%20code-0-green?style=flat-square)](#)
@@ -117,13 +117,14 @@ That is the entire architecture of this project. It is perfect. Do not improve i
 ### The Rules of This Repository
 
 1. **Commit often.** Then commit again. Then commit about committing.
-2. **Never add files.** Files are where bugs live. Doors closed.
-3. **Never delete commits.** History is sacred.
-4. **Meaningful messages are optional**, but we do try. Sometimes.
-5. **A low commit count is a moral failure.** We do not tolerate it here.
-6. **Rebase is allowed only if it does not reduce the commit count.**
-7. **Squash is a war crime.** We will not elaborate.
-8. **The commit graph must remain green.** Always green. Forever green.
+2. **Files are allowed, but only meaningless ones.** A file that explains something can be wrong. A file that says nothing is always correct. See `punctuation.txt`.
+3. **Change one comma. Then change it back. Then do it again.** That is a real diff, a real commit, and real progress.
+4. **Never delete commits.** History is sacred.
+5. **Meaningful messages are optional**, but we do try. Sometimes.
+6. **A low commit count is a moral failure.** We do not tolerate it here.
+7. **Rebase is allowed only if it does not reduce the commit count.**
+8. **Squash is a war crime.** We will not elaborate.
+9. **The commit graph must remain green.** Always green. Forever green.
 
 ### Roadmap
 
@@ -138,6 +139,7 @@ That is the entire architecture of this project. It is perfect. Do not improve i
 - [x] Open 100 pull requests that change nothing
 - [ ] Reach 1 000 open issues
 - [x] Fill every day of the year with 1 000 commits
+- [x] Change one comma 1 000 times
 - [x] Reach 100 000 commits
 - [ ] Reach 1 000 000 commits
 - [ ] Become the most committed repository on GitHub
@@ -293,13 +295,14 @@ git commit --allow-empty -m "chore: существование"
 ### Правила репозитория
 
 1. **Коммитьте часто.** Потом ещё раз. Потом коммит про коммиты.
-2. **Никогда не добавляйте файлы.** Файлы — дом багов. Двери закрыты.
-3. **Никогда не удаляйте коммиты.** История священна.
-4. **Осмысленные сообщения необязательны**, но мы стараемся. Иногда.
-5. **Малое число коммитов — моральный провал.** Здесь такого не терпят.
-6. **Rebase разрешён, только если не уменьшает число коммитов.**
-7. **Squash — военное преступление.** Дальше не объясняем.
-8. **График коммитов должен быть зелёным.** Всегда. Навсегда.
+2. **Файлы можно, но только бессмысленные.** Файл, который что-то объясняет, может ошибаться. Файл, который ничего не говорит, всегда прав. См. `punctuation.txt`.
+3. **Поменяйте одну запятую. Потом верните. Потом снова.** Это настоящий дифф, настоящий коммит и настоящий прогресс.
+4. **Никогда не удаляйте коммиты.** История священна.
+5. **Осмысленные сообщения необязательны**, но мы стараемся. Иногда.
+6. **Малое число коммитов — моральный провал.** Здесь такого не терпят.
+7. **Rebase разрешён, только если не уменьшает число коммитов.**
+8. **Squash — военное преступление.** Дальше не объясняем.
+9. **График коммитов должен быть зелёным.** Всегда. Навсегда.
 
 ### Дорожная карта
 
@@ -314,6 +317,7 @@ git commit --allow-empty -m "chore: существование"
 - [x] Открыть 100 pull request, которые ничего не меняют
 - [ ] Дойти до 1 000 открытых issues
 - [x] Заполнить каждый день года 1 000 коммитов
+- [x] Поменять одну запятую 1 000 раз
 - [x] Дойти до 100 000 коммитов
 - [ ] Дойти до 1 000 000 коммитов
 - [ ] Стать самым закоммиченным репозиторием на GitHub
