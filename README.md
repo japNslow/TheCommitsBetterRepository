@@ -2,6 +2,8 @@
 
 [![Commits](https://img.shields.io/github/commit-activity/t/japNslow/TheCommitsBetterRepository?label=commits&style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/commits)
 [![Files](https://img.shields.io/badge/files-1-blue?style=flat-square)](./README.md)
+[![Issues](https://img.shields.io/github/issues/japNslow/TheCommitsBetterRepository?label=issues&style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/issues)
+[![Pull requests](https://img.shields.io/github/issues-pr/japNslow/TheCommitsBetterRepository?label=pull%20requests&style=flat-square)](https://github.com/japNslow/TheCommitsBetterRepository/pulls)
 [![Lines of code](https://img.shields.io/badge/lines%20of%20code-0-green?style=flat-square)](#)
 [![Quality](https://img.shields.io/badge/quality-COMMITS%20%3E%20EVERYTHING-critical?style=flat-square)](#)
 [![License](https://img.shields.io/badge/license-DO%20WHATEVER-lightgrey?style=flat-square)](#license)
