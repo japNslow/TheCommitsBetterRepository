@@ -95,8 +95,9 @@ That is the entire architecture of this project. It is perfect. Do not improve i
 - [x] Reach 200 commits
 - [x] Reach 400 commits
 - [x] Reach 700 commits
-- [ ] Reach 1 000 commits
-- [ ] Reach 10 000 commits
+- [x] Reach 1 000 commits
+- [x] Reach 10 000 commits
+- [ ] Reach 100 000 commits
 - [ ] Become the most committed repository on GitHub
 - [ ] Still contain zero lines of code
 - [ ] Get featured in a "top repositories" list anyway
@@ -231,8 +232,9 @@ git commit --allow-empty -m "chore: существование"
 - [x] Дойти до 200 коммитов
 - [x] Дойти до 400 коммитов
 - [x] Дойти до 700 коммитов
-- [ ] Дойти до 1 000 коммитов
-- [ ] Дойти до 10 000 коммитов
+- [x] Дойти до 1 000 коммитов
+- [x] Дойти до 10 000 коммитов
+- [ ] Дойти до 100 000 коммитов
 - [ ] Стать самым закоммиченным репозиторием на GitHub
 - [ ] По-прежнему содержать ноль строк кода
 - [ ] Попасть в список «топ репозиториев» и всё равно
