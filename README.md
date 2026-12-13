@@ -59,6 +59,41 @@ Notice what is *not* in the table: lines of code, features, users, stars,
 downloads, uptime, or whether the software actually does anything at all.
 Those are vanity metrics invented by people whose commit count is embarrassingly low.
 
+### Issues and Pull Requests Are Worth More Than the Repository
+
+Commits prove that you were typing. **Issues prove that you were thinking.**
+**Pull requests prove that you were shipping.** A repository with a thousand
+commits and an empty issue tracker is a monument to loneliness: one person,
+alone in a terminal, talking to nobody.
+
+Open issues are the truest signal of a healthy project. Every issue is a person
+who cared enough to write it down. Every pull request is a person who cared
+enough to open one. It does not matter that the same person wrote all of them.
+It does not matter that none of them do anything. What matters is that the
+numbers are visible on the front page.
+
+| Open issues | Verdict                                            |
+| ----------- | -------------------------------------------------- |
+| 0           | Ghost town. Nobody has ever had an idea here.      |
+| 1–9         | Someone sneezed in the general direction of work.  |
+| 10–49       | A hobbyist with opinions.                          |
+| 50–199      | **Thought leader.** Invited to podcast guest spots.|
+| 200–999     | **Institution.** Gets a foundation, a board, a gala.|
+| 1 000+      | **Movement.** Statues are commissioned.            |
+
+The same scale applies to pull requests, except a pull request is worth roughly
+two issues, because it includes the audacity of *requesting a review*.
+
+Our position is simple and we will defend it in any thread:
+
+> **The repository is not the product. The repository is the artifact of the
+> process, and the process is measured in issues and pull requests.**
+
+Which is why this repository contains one hundred issues about things that will
+never be built, and one hundred pull requests that change exactly nothing. Each
+one has a title, a body, a number, and a permalink. Together they are worth more
+than every line of code we never wrote.
+
 ### Why Empty Commits?
 
 Because content is a distraction from the mission.
@@ -97,6 +132,9 @@ That is the entire architecture of this project. It is perfect. Do not improve i
 - [x] Reach 700 commits
 - [x] Reach 1 000 commits
 - [x] Reach 10 000 commits
+- [x] Open 100 issues about nothing
+- [x] Open 100 pull requests that change nothing
+- [ ] Reach 1 000 open issues
 - [ ] Reach 100 000 commits
 - [ ] Become the most committed repository on GitHub
 - [ ] Still contain zero lines of code
@@ -197,6 +235,40 @@ DO WHATEVER YOU WANT, BUT COMMIT.
 звёзд, загрузок, uptime и того, делает ли софт вообще хоть что-нибудь. Всё это
 метрики тщеславия, придуманные людьми с позорно низким числом коммитов.
 
+### Issues и Pull Request важнее самого репозитория
+
+Коммиты доказывают, что ты печатал. **Issues доказывают, что ты думал.**
+**Pull request доказывают, что ты выпускал.** Репозиторий с тысячей коммитов и
+пустым трекером — памятник одиночеству: один человек в терминале, разговаривающий
+сам с собой.
+
+Открытые issues — самый честный сигнал живого проекта. Каждая issue — это человек,
+которому было не всё равно. Каждый PR — человек, которому было не всё равно
+настолько, что он нажал кнопку. Неважно, что все они написаны одним и тем же
+человеком. Неважно, что ни одна из них ничего не делает. Важно, что цифры видны
+на главной странице.
+
+| Открытых issues | Вердикт                                              |
+| --------------- | ---------------------------------------------------- |
+| 0               | Пустошь. Здесь никогда ни у кого не было идей.       |
+| 1–9             | Кто-то чихнул в сторону работы.                      |
+| 10–49           | Хобби с амбициями.                                   |
+| 50–199          | **Лидер мнений.** Зовут гостем в подкасты.           |
+| 200–999         | **Институция.** Фонд, совет директоров, гала-ужин.   |
+| 1 000+          | **Движение.** Заказывают памятники.                  |
+
+Та же шкала работает для PR, только PR примерно в два раза ценнее issue, потому
+что включает в себя наглость *запросить ревью*.
+
+Наша позиция проста, и мы будем её защищать в любом треде:
+
+> **Репозиторий — это не продукт. Репозиторий — артефакт процесса, а процесс
+> измеряется количеством issues и pull request.**
+
+Поэтому здесь сто issues о том, что никогда не будет сделано, и сто pull request,
+которые не меняют ровно ничего. У каждого есть заголовок, описание, номер и
+постоянная ссылка. Всё это вместе ценнее, чем весь код, который мы не написали.
+
 ### Почему пустые коммиты?
 
 Потому что контент отвлекает от миссии.
@@ -234,6 +306,9 @@ git commit --allow-empty -m "chore: существование"
 - [x] Дойти до 700 коммитов
 - [x] Дойти до 1 000 коммитов
 - [x] Дойти до 10 000 коммитов
+- [x] Открыть 100 issues ни о чём
+- [x] Открыть 100 pull request, которые ничего не меняют
+- [ ] Дойти до 1 000 открытых issues
 - [ ] Дойти до 100 000 коммитов
 - [ ] Стать самым закоммиченным репозиторием на GitHub
 - [ ] По-прежнему содержать ноль строк кода
