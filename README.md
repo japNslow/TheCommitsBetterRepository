@@ -93,6 +93,8 @@ That is the entire architecture of this project. It is perfect. Do not improve i
 - [x] Create the repository
 - [x] Write a README longer than the codebase
 - [x] Reach 200 commits
+- [x] Reach 400 commits
+- [x] Reach 700 commits
 - [ ] Reach 1 000 commits
 - [ ] Reach 10 000 commits
 - [ ] Become the most committed repository on GitHub
@@ -227,6 +229,8 @@ git commit --allow-empty -m "chore: существование"
 - [x] Создать репозиторий
 - [x] Написать README длиннее, чем кодовая база
 - [x] Дойти до 200 коммитов
+- [x] Дойти до 400 коммитов
+- [x] Дойти до 700 коммитов
 - [ ] Дойти до 1 000 коммитов
 - [ ] Дойти до 10 000 коммитов
 - [ ] Стать самым закоммиченным репозиторием на GitHub
